@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|c:\\users\\upn\\desktop\\t1\\practica\\practica\\listaenlazadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|solutionrelative:practica\\listaenlazadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|c:\\users\\upn\\desktop\\t1\\practica\\practica\\gato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|solutionrelative:practica\\gato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|c:\\users\\upn\\desktop\\t1\\practica\\practica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|solutionrelative:practica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|c:\\users\\upn\\desktop\\t1\\practica\\practica\\nodos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{819673CD-E9A0-4E68-A270-A0443F58A715}|Practica\\Practica.csproj|solutionrelative:practica\\nodos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ListaEnlazadaS.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\ListaEnlazadaS.cs",
+              "RelativeDocumentMoniker": "Practica\\ListaEnlazadaS.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\ListaEnlazadaS.cs",
+              "RelativeToolTip": "Practica\\ListaEnlazadaS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T15:37:24.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NodoS.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\NodoS.cs",
+              "RelativeDocumentMoniker": "Practica\\NodoS.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\NodoS.cs",
+              "RelativeToolTip": "Practica\\NodoS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T15:35:09.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gato.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\Gato.cs",
+              "RelativeDocumentMoniker": "Practica\\Gato.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\Gato.cs",
+              "RelativeToolTip": "Practica\\Gato.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T15:23:55.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\Program.cs",
+              "RelativeDocumentMoniker": "Practica\\Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\Practica\\Practica\\Program.cs",
+              "RelativeToolTip": "Practica\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T15:23:18.033Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
